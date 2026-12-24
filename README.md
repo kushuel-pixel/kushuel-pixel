@@ -94,6 +94,8 @@ I’m not a specialist in the fields I explore. I rely on AI for most of the wor
 
 **Feel free to write in English.** I work in Japanese and use AI to translate written conversations in other languages.
 
+**Email** · [kushuel.labs@gmail.com](mailto:kushuel.labs@gmail.com)
+
 “Could we do this with AI?” is a great way to start a conversation. You can find me on [X (@kushu_Poe)](https://x.com/kushu_Poe).
 
 ## お仕事・共同研究について
@@ -125,5 +127,7 @@ AIを使って、どこまでのことができるのかに興味があります
 「これ、AIを使ったらできるんじゃないか？」
 
 そんなお話も歓迎です。
+
+**お問い合わせ** · [kushuel.labs@gmail.com](mailto:kushuel.labs@gmail.com)
 
 [X · @kushu_Poe](https://x.com/kushu_Poe) — AI experiments and games, mostly in Japanese. AIで遊んでいて気になったことや、ゲームの話をしていますｗ
