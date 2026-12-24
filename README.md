@@ -1,13 +1,44 @@
-# kushuel（クシュ）｜AIを使った研究・開発と検証
+# kushuel（クシュ） · Building and testing ideas with AI
+
+## 🍎 Can ionic wind lift an apple? ｜ イオン風でリンゴは浮くか？
+
+> We finally got it off the ground. We hadn’t even put the apple on it yet.  
+> やっと浮いた。まだリンゴ載せてないんだけどｗ
+
+[![A 200 g apple in a simulated 9 m/s gust. The rig touches down at 2.4× thrust per watt and recovers at 2.5×. 200 gのリンゴで突風を試すシミュレーション](https://raw.githubusercontent.com/kushuel-pixel/kushuel-pixel/main/assets/anti-newton.gif)](https://anti-newton-lab.cream-giant-3354.chatgpt.site/en#gust)
+
+**[Try the simulator](https://anti-newton-lab.cream-giant-3354.chatgpt.site/lab-en#case-gust)** · [Follow all 14 experiments](https://anti-newton-lab.cream-giant-3354.chatgpt.site/en)  
+**[シミュレーターを試す](https://anti-newton-lab.cream-giant-3354.chatgpt.site/lab#case-gust)** · [14通りの試行錯誤をたどる](https://anti-newton-lab.cream-giant-3354.chatgpt.site/)
+
+Same apple, same gust. In this simulation the rig lands at **2.4×** the reference thrust per watt and recovers at **2.5×**. Can you keep it hovering at 50 cm?
+
+同じリンゴ、同じ突風。電力あたりの推力を論文値の **2.4倍から2.5倍** に変えたら、今度は持ち直しました。実機での飛行は未検証です。
+
+<details>
+<summary>Why I ended up thinking about hot-air balloons</summary>
+
+A 200 g apple weighs about 1.96 N. The thrusters could deliver 2.53 N. I thought we had it.
+
+> What am I supposed to do with it if it’s still plugged in? 😂
+
+I added a battery. Now even the empty rig was too heavy. A second battery made things worse. With a lighter rig and better batteries and thrusters in the model, it finally rose about 23 cm in ten seconds. That was the empty rig.
+
+Once it could carry the apple, I tried a crosswind. Then, back in still air, I tried battery voltage sag and thruster heating separately. It stayed up each time. With both turned on, it landed with **89% of its battery left**.
+
+So now I’m wondering if we could use the waste heat to fill a balloon. I haven’t tested that part yet.
+
+[Model assumptions and sources](https://anti-newton-lab.cream-giant-3354.chatgpt.site/lab-en#sources)
+
+</details>
+
+<details>
+<summary>リンゴを浮かせたかったのに、なぜか気球の話になるまで</summary>
 
 「イオン風でリンゴを1個、浮かせられるかな？」と気になって、AIとシミュレーターを作りました。
 
 > コードつけたままでなにに使うの？ｗ
 
 それで電池を積んだら、今度はリンゴを降ろしても浮かない。気がついたら「推進器の熱で気球を膨らませられないか」まで考えてました。だいたいいつもこんな感じですｗ
-
-<details>
-<summary>🍎 リンゴを浮かせたい。思考の流れを読む</summary>
 
 リンゴは200 g。推力は足りそうに見えたのに、電池と機体も一緒に浮かせるとなると、全然足りない。電池を倍にしてみたら、増えた推力より電池の重さの方が大きい。
 
@@ -23,9 +54,15 @@
 
 AIと作った簡易モデルでの計算です。実機での飛行と、排熱を気球に使う案は未検証です。
 
+[モデルの仮定と出典](https://anti-newton-lab.cream-giant-3354.chatgpt.site/lab#sources)
+
 </details>
 
-[X（@kushu_Poe）](https://x.com/kushu_Poe) では、AIで遊んでいて気になったことや、ゲームの話をしていますｗ
+## How I work ｜ AIを使った研究・開発と検証
+
+I rely on AI to read and write English and code. We work in Japanese. I decide what to investigate, what to try next, and which results to use. Sometimes that means asking why a shogi engine changed its move. Sometimes it means getting Lean 4 to check a proof.
+
+**[Research notes in English](https://github.com/kushuel-pixel/kushuel-pixel/blob/main/RESEARCH.md)** · [Shogi experiments](https://github.com/kushuel-pixel/kushuel-pixel/blob/main/RESEARCH.md#shogi) · [Timeline](https://github.com/kushuel-pixel/kushuel-pixel/blob/main/RESEARCH.md#timeline) · [12 ACC submissions](https://github.com/kushuel-pixel/kushuel-pixel/blob/main/RESEARCH.md#andrews-curtis-challenge)
 
 私は英語もプログラムコードも、自力では読み書きできません。AIと日本語で対話しながら、何を調べるか、次に何を試すか、どの結果を採用するかを私が決めています。
 
@@ -39,4 +76,4 @@ AIを使った仮説の検証と反証、プログラミング言語とコンパ
 - [ゲームの試作](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/janken.md) · [Path of Buildingの調査](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/pob.md)
 - [4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4) · [数学とLean 4による形式検証](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/math.md) · [ACCの研究記録](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/acc.md)
 
-*I rely on AI to read and write both English and code. I work with AI in Japanese to build software and test hypotheses. I decide what to explore and which results to use. My public repositories include selected examples of formal verification in Lean 4.*
+[X · @kushu_Poe](https://x.com/kushu_Poe) — AI experiments and games, mostly in Japanese. AIで遊んでいて気になったことや、ゲームの話をしていますｗ
