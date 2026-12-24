@@ -76,4 +76,34 @@ AIを使った仮説の検証と反証、プログラミング言語とコンパ
 - [ゲームの試作](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/janken.md) · [Path of Buildingの調査](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/pob.md)
 - [4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4) · [数学とLean 4による形式検証](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/math.md) · [ACCの研究記録](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/acc.md)
 
+## お仕事・共同研究について
+
+AIを使って、どこまでのことができるのかに興味があります。
+
+数学、プログラミング言語、コンパイラ、シミュレーションなど、面白そうだと思ったことに分野を問わず挑戦しています。
+
+**特に興味のある研究テーマ**
+
+- AIエージェントの運用と協調
+- AIによる研究・開発の自動化
+- AIの性能評価と検証方法
+- 限られた計算資源での研究効率の向上
+- 専門知識を持たない人間とAIによる研究の可能性
+
+**お仕事・共同研究のご相談**
+
+面白そうな課題がありましたら、お気軽にご相談ください。有償の調査・開発・検証や共同研究にも関心があります。
+
+私は各分野の専門家ではありません。コードや英語の読み書きも含め、作業の大部分にAIを活用しています。私は研究の方向性や試す内容、結果の採否を判断しています。
+
+そのため、以下の点をご理解いただける方との活動を希望しています。
+
+- 研究・開発にAIを積極的に使用します。
+- やり取りは日本語、またはAI翻訳を利用した文章で行います。
+- 専門的な知識については、教えていただきながら取り組むことも歓迎します。
+
+「これ、AIを使ったらできるんじゃないか？」
+
+そんなお話も歓迎です。
+
 [X · @kushu_Poe](https://x.com/kushu_Poe) — AI experiments and games, mostly in Japanese. AIで遊んでいて気になったことや、ゲームの話をしていますｗ
