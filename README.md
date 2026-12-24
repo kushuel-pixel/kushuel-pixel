@@ -76,6 +76,26 @@ AIを使った仮説の検証と反証、プログラミング言語とコンパ
 - [ゲームの試作](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/janken.md) · [Path of Buildingの調査](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/pob.md)
 - [4×4ライツアウト](https://github.com/kushuel-pixel/lean-lights-out-4x4) · [数学とLean 4による形式検証](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/math.md) · [ACCの研究記録](https://github.com/kushuel-pixel/ai-development-notes-public/blob/main/cases/acc.md)
 
+## Paid work and research collaborations
+
+I’m open to paid projects in research, software development, and testing, as well as joint research. I follow interesting questions wherever they lead. So far, that’s taken me into mathematics, programming languages, compilers, and simulations.
+
+**Questions I’d love to explore**
+
+- When do several AI agents do better than one, and how should they divide the work?
+- Which parts of research and development can we automate with AI?
+- How can we measure an AI system’s performance and verify its results?
+- How can we test more ideas with the same computing budget?
+- How far can someone take a research project with AI in a field they’re new to?
+
+**Working together**
+
+I’m not a specialist in the fields I explore. I rely on AI for most of the work, including reading and writing code and English. I choose what to investigate, what to try next, and which results to use. If you know the field, I’d be happy to learn from you as we work together.
+
+**Feel free to write in English.** I work in Japanese and use AI to translate written conversations in other languages.
+
+“Could we do this with AI?” is a great way to start a conversation. You can find me on [X (@kushu_Poe)](https://x.com/kushu_Poe).
+
 ## お仕事・共同研究について
 
 AIを使って、どこまでのことができるのかに興味があります。
